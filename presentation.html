@@ -228,6 +228,54 @@
       font-weight: 500;
     }
 
+    /* ─── VOICE BLOCK ─── */
+    .voice-block {
+      margin-top: 32px;
+      background: linear-gradient(135deg, var(--dark) 0%, #2D1B5E 100%);
+      border-radius: var(--radius);
+      padding: 36px 40px;
+      color: var(--white);
+    }
+    .voice-block-label {
+      font-size: 0.75rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 24px;
+    }
+    .voice-traits {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .voice-trait {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+    .voice-trait-icon {
+      font-size: 1.3rem;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .voice-trait strong {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--white);
+      margin-bottom: 4px;
+    }
+    .voice-trait span {
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.65);
+      line-height: 1.6;
+    }
+    @media (max-width: 700px) {
+      .voice-traits { grid-template-columns: 1fr; }
+      .voice-block { padding: 28px 24px; }
+    }
+
     /* ─── SECTION 2: HOW TO USE ─── */
     #how { padding: 72px 0 0; }
     .steps { display: flex; flex-direction: column; gap: 2px; }
@@ -435,8 +483,8 @@
     <h1>Your words.<br><em>Your voice.</em><br>Powered by AI.</h1>
     <p class="hero-subtitle">
       We built a writing tool that sounds exactly like you, Adina —
-      drawn from 10 of your actual newsletters. Open it, type a topic,
-      and get a full draft in your voice in seconds.
+      drawn from your actual newsletters, teaching videos, and audio recordings.
+      Open it, type a topic, and get a full draft in your voice in seconds.
     </p>
     <div class="hero-badge">
       <span class="dot"></span>
@@ -462,7 +510,7 @@
       <div class="what-card">
         <div class="what-card-icon">💜</div>
         <h3>Built from your real writing</h3>
-        <p>We analyzed 10 of your actual weekly newsletters — from February through May 2026 — plus two of your teaching video transcripts, to capture exactly how you think and write.</p>
+        <p>We analyzed your actual weekly newsletters alongside your teaching video transcripts and audio recordings, to capture exactly how you think and write.</p>
       </div>
       <div class="what-card">
         <div class="what-card-icon">✨</div>
@@ -481,13 +529,62 @@
       </div>
     </div>
 
+    <!-- VOICE DESCRIPTION -->
+    <div class="voice-block">
+      <div class="voice-block-label">Her voice, in brief</div>
+      <div class="voice-traits">
+        <div class="voice-trait">
+          <div class="voice-trait-icon">🔁</div>
+          <div>
+            <strong>Personal → Universal → Jewish</strong>
+            <span>She opens with something intimate — a moment, a question, a quiet observation. Then she widens it to a feeling everyone knows. Then she roots it in Torah.</span>
+          </div>
+        </div>
+        <div class="voice-trait">
+          <div class="voice-trait-icon">💬</div>
+          <div>
+            <strong>Warm and conversational, never preachy</strong>
+            <span>She writes like she's talking to a close friend — honest, a little funny at the start, deeply real by the end.</span>
+          </div>
+        </div>
+        <div class="voice-trait">
+          <div class="voice-trait-icon">❓</div>
+          <div>
+            <strong>Rhetorical questions that make you feel seen</strong>
+            <span>She asks the question you didn't know you were carrying. Then she sits with you in it before offering an answer.</span>
+          </div>
+        </div>
+        <div class="voice-trait">
+          <div class="voice-trait-icon">✦</div>
+          <div>
+            <strong>Short lines. Punchy paragraphs.</strong>
+            <span>She uses line breaks like punctuation. A single sentence gets its own paragraph when it matters. The rhythm is unmistakably hers.</span>
+          </div>
+        </div>
+        <div class="voice-trait">
+          <div class="voice-trait-icon">🕯️</div>
+          <div>
+            <strong>Hebrew woven in naturally</strong>
+            <span>Hashem, chesed, neshama, chizuk — never explained, always felt. Jewish language that lands without a glossary.</span>
+          </div>
+        </div>
+        <div class="voice-trait">
+          <div class="voice-trait-icon">💜</div>
+          <div>
+            <strong>Ends with an invitation, not a demand</strong>
+            <span>"Chag Sameach, my dear Souled Sisters." She closes gently — a blessing, a nudge, a hope. Never a pitch.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
     <div class="source-bar">
       <span class="source-bar-label">Built from</span>
       <div class="source-chips">
-        <span class="chip">10 newsletters (Feb–May 2026)</span>
-        <span class="chip">2 teaching videos</span>
+        <span class="chip">Her newsletters</span>
+        <span class="chip">Teaching videos &amp; audio</span>
         <span class="chip">QA transcripts</span>
-        <span class="chip">Birthday blessing</span>
+        <span class="chip">Personal writings</span>
       </div>
     </div>
   </section>
