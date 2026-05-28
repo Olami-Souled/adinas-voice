@@ -1,0 +1,17 @@
+steps:
+  - name: 'gcr.io/cloud-builders/docker'
+    args: ['build', '-t', 'us-east1-docker.pkg.dev/$PROJECT_ID/cloud-run-source-deploy/adinas-voice', '.']
+  - name: 'gcr.io/cloud-builders/docker'
+    args: ['push', 'us-east1-docker.pkg.dev/$PROJECT_ID/cloud-run-source-deploy/adinas-voice']
+  - name: 'gcr.io/google.com/cloudsdktool/cloud-sdk'
+    entrypoint: gcloud
+    args:
+      - run
+      - deploy
+      - adinas-voice
+      - --image=us-east1-docker.pkg.dev/$PROJECT_ID/cloud-run-source-deploy/adinas-voice
+      - --region=us-east1
+      - --allow-unauthenticated
+      - --project=$PROJECT_ID
+options:
+  logging: CLOUD_LOGGING_ONLY
